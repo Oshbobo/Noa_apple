@@ -1,0 +1,60 @@
+{
+  "project": "מתרגלים ספרות — תפוחים מן המדבר",
+  "note": "קבצי האודיו כווצו לדיבור בלבד. לא בוצע קיצור זמן.",
+  "chapters": [
+    {
+      "id": "01",
+      "title": "מה הסיפור הזה באמת מספר?",
+      "file": "audio/01-what-the-story-is-about.m4a",
+      "duration": "15:39"
+    },
+    {
+      "id": "02",
+      "title": "תקציר העלילה לפי תחנות",
+      "file": "audio/02-plot-summary-by-stations.m4a",
+      "duration": "9:33"
+    },
+    {
+      "id": "03",
+      "title": "ויקטוריה והשינוי שהיא עוברת",
+      "file": "audio/03-victoria-character-change.m4a",
+      "duration": "14:01"
+    },
+    {
+      "id": "04",
+      "title": "רבקה ודובי — בחירה, אהבה וחופש",
+      "file": "audio/04-rebecca-dovi-love-freedom.m4a",
+      "duration": "21:03"
+    },
+    {
+      "id": "05",
+      "title": "הקונפליקט המרכזי — מסורת מול חופש",
+      "file": "audio/05-main-conflict-tradition-freedom.m4a",
+      "duration": "4:35"
+    },
+    {
+      "id": "06",
+      "title": "שם הסיפור — תפוחים מן המדבר",
+      "file": "audio/06-title-apples-from-the-desert.m4a",
+      "duration": "21:52"
+    },
+    {
+      "id": "07",
+      "title": "מוטיב התפוח, החלום ומשמעות השמות",
+      "file": "audio/07-symbols-apple-dream-names.m4a",
+      "duration": "15:51"
+    },
+    {
+      "id": "08",
+      "title": "איך כותבים תשובה טובה בספרות",
+      "file": "audio/08-how-to-answer-literature.m4a",
+      "duration": "16:59"
+    },
+    {
+      "id": "09",
+      "title": "חזרה אחרונה לפני מבחן",
+      "file": "audio/09-final-exam-recap.m4a",
+      "duration": "14:33"
+    }
+  ]
+}
